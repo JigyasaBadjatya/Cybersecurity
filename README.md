@@ -6,6 +6,7 @@ In cybersecurity, understanding normal network behavior is essential in order to
 
 This project establishes a structured baseline reference for future security analysis.
 
+
 Objective:
 
 The objective of this project is to:
@@ -19,6 +20,7 @@ Understand DNS query-resolution process
 Examine ICMP connectivity behavior
 
 Evaluate protocol distribution using Protocol Hierarchy statistics
+
 
 Environment Details:
 
@@ -37,6 +39,7 @@ Web browsing (Google, YouTube)
 DNS resolution
 
 ICMP ping test (ping 8.8.8.8 -n 5)
+
 
 Analysis Performed
 
@@ -116,6 +119,7 @@ TLS: 3.5% (HTTPS encrypted traffic)
 DNS: 0.3%
 
 ICMP: 0.1%
+
 
 Key Observations:
 
